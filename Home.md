@@ -4,19 +4,26 @@ En el mundo de la programación, una clase actúa como un modelo o patrón a par
 En el lenguaje de programación Python, una clase se define utilizando la palabra clave "class", seguida del nombre de la clase y dos puntos (:). A continuación, se encuentra el cuerpo de la clase, donde se encuentran las definiciones de métodos y atributos. Estos elementos pueden ser públicos o privados dependiendo del nivel de acceso deseado.
 
 En resumen, una clase en Python sirve como base para crear objetos con características y comportamientos similares, pero con la posibilidad de tener valores únicos para cada uno.
+
+**Elementos de una clase:**
+
+**Atributos:** Son las variables que almacenan el estado de un objeto. Se definen dentro de la clase utilizando la asignación simple o métodos **especiales.**
+**Métodos:** Son las funciones que definen el comportamiento de un objeto. Se definen dentro de la clase utilizando la palabra clave def.
+
 ![image](https://github.com/ProgOrientadaObjetos-P-A-AA2024/consulta-1bim-Dacampoverde11/assets/147666274/f9278267-79a5-4a4b-9b21-62f098fdee74)
+
 En este ejemplo, Persona es una clase que tiene un constructor __init__ y un método saludar. El constructor __init__ se utiliza para inicializar los atributos de la instancia (self) cuando se crea un nuevo objeto de tipo Persona.
 
 ## **OBJETOS EN PYTHON**
-Un objeto es una instancia específica de una clase. Cada objeto es una entidad independiente que tiene sus propios atributos y puede ejecutar los métodos definidos en su clase.
+Los objetos son instancias de una clase, es decir, representaciones concretas de los atributos y métodos definidos en la clase. Se crean utilizando la palabra clave new seguida del nombre de la clase y entre paréntesis se pueden especificar valores iniciales para los atributos.
 
-**Creación de Objetos**
-Para crear un objeto en Python, se llama a la clase como si fuera una función:
 ![image](https://github.com/ProgOrientadaObjetos-P-A-AA2024/consulta-1bim-Dacampoverde11/assets/147666274/d9b8821f-b0bf-4efc-87e1-85942e1fe83e)
+
 En este ejemplo, persona1 y persona2 son objetos (instancias) de la clase Persona. Cada uno tiene sus propios valores para los atributos nombre y edad.
 
 ## **Constructores en Python**
-El constructor es un método especial en Python que se llama automáticamente cuando se crea una nueva instancia de una clase. Su nombre es __init__, y se usa para inicializar los atributos de la instancia.
+
+El constructor es un método especial que se ejecuta automáticamente cuando se crea un objeto. Su función principal es inicializar los atributos del objeto con valores predeterminados o especificados por el usuario. El nombre del constructor por defecto es __init__.
 
 **Uso del Constructor**
 ![image](https://github.com/ProgOrientadaObjetos-P-A-AA2024/consulta-1bim-Dacampoverde11/assets/147666274/bb3e1090-3098-4ed4-b073-300926e69495)
