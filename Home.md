@@ -13,7 +13,7 @@ Para crear un objeto en Python, se llama a la clase como si fuera una función:
 ![image](https://github.com/ProgOrientadaObjetos-P-A-AA2024/consulta-1bim-Dacampoverde11/assets/147666274/d9b8821f-b0bf-4efc-87e1-85942e1fe83e)
 En este ejemplo, persona1 y persona2 son objetos (instancias) de la clase Persona. Cada uno tiene sus propios valores para los atributos nombre y edad.
 
-**# Constructores en Python**
+# **Constructores en Python**
 El constructor es un método especial en Python que se llama automáticamente cuando se crea una nueva instancia de una clase. Su nombre es __init__, y se usa para inicializar los atributos de la instancia.
 
 **Uso del Constructor**
