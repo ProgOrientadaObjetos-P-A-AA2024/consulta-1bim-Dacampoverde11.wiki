@@ -4,6 +4,7 @@ En Python, una clase es una plantilla para crear objetos. Define un nuevo tipo d
 **Definición de Clases**
 Para definir una clase en Python, utilizamos la palabra clave class, seguida del nombre de la clase y dos puntos :. Dentro de la clase, se definen los atributos y métodos que caracterizan a los objetos que se crearán a partir de esa clase.
 ![image](https://github.com/ProgOrientadaObjetos-P-A-AA2024/consulta-1bim-Dacampoverde11/assets/147666274/f9278267-79a5-4a4b-9b21-62f098fdee74)
+En este ejemplo, Persona es una clase que tiene un constructor __init__ y un método saludar. El constructor __init__ se utiliza para inicializar los atributos de la instancia (self) cuando se crea un nuevo objeto de tipo Persona.
 
 # **OBJETOS EN PYTHON**
 Un objeto es una instancia específica de una clase. Cada objeto es una entidad independiente que tiene sus propios atributos y puede ejecutar los métodos definidos en su clase.
@@ -21,7 +22,10 @@ El constructor es un método especial en Python que se llama automáticamente cu
 
 # **Ventajas de Usar Clases, Objetos y Constructores**
 **Encapsulación**: Permite agrupar datos (atributos) y comportamiento (métodos) en una sola unidad.
+
 **Reutilización de Código**: Las clases permiten definir plantillas reutilizables para crear múltiples objetos con el mismo comportamiento.
+
 **Modularidad**: Facilita la organización del código en partes más pequeñas y manejables.
+
 **Herencia y Polimorfismo**: Permite la creación de jerarquías de clases y la reutilización de comportamientos a través de la herencia, así como el polimorfismo que permite tratar objetos de diferentes clases de manera uniforme.
 
