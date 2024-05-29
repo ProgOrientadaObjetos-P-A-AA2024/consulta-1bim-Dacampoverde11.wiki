@@ -7,7 +7,8 @@ En resumen, una clase en Python sirve como base para crear objetos con caracter�
 
 **Elementos de una clase:**
 
-**Atributos:** Son las variables que almacenan el estado de un objeto. Se definen dentro de la clase utilizando la asignación simple o métodos **especiales.**
+**Atributos:** Son las variables que almacenan el estado de un objeto. Se definen dentro de la clase utilizando la asignación simple o métodos especiales.
+
 **Métodos:** Son las funciones que definen el comportamiento de un objeto. Se definen dentro de la clase utilizando la palabra clave def.
 
 ![image](https://github.com/ProgOrientadaObjetos-P-A-AA2024/consulta-1bim-Dacampoverde11/assets/147666274/f9278267-79a5-4a4b-9b21-62f098fdee74)
