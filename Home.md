@@ -1,0 +1,27 @@
+# **CLASES EN PYTHON**
+En Python, una clase es una plantilla para crear objetos. Define un nuevo tipo de dato que puede contener tanto datos (atributos) como funciones (métodos) que operan sobre esos datos.
+
+**Definición de Clases**
+Para definir una clase en Python, utilizamos la palabra clave class, seguida del nombre de la clase y dos puntos :. Dentro de la clase, se definen los atributos y métodos que caracterizan a los objetos que se crearán a partir de esa clase.
+![image](https://github.com/ProgOrientadaObjetos-P-A-AA2024/consulta-1bim-Dacampoverde11/assets/147666274/f9278267-79a5-4a4b-9b21-62f098fdee74)
+
+# **OBJETOS EN PYTHON**
+Un objeto es una instancia específica de una clase. Cada objeto es una entidad independiente que tiene sus propios atributos y puede ejecutar los métodos definidos en su clase.
+
+**Creación de Objetos**
+Para crear un objeto en Python, se llama a la clase como si fuera una función:
+![image](https://github.com/ProgOrientadaObjetos-P-A-AA2024/consulta-1bim-Dacampoverde11/assets/147666274/d9b8821f-b0bf-4efc-87e1-85942e1fe83e)
+En este ejemplo, persona1 y persona2 son objetos (instancias) de la clase Persona. Cada uno tiene sus propios valores para los atributos nombre y edad.
+
+**# Constructores en Python**
+El constructor es un método especial en Python que se llama automáticamente cuando se crea una nueva instancia de una clase. Su nombre es __init__, y se usa para inicializar los atributos de la instancia.
+
+**Uso del Constructor**
+![image](https://github.com/ProgOrientadaObjetos-P-A-AA2024/consulta-1bim-Dacampoverde11/assets/147666274/bb3e1090-3098-4ed4-b073-300926e69495)
+
+# **Ventajas de Usar Clases, Objetos y Constructores**
+**Encapsulación**: Permite agrupar datos (atributos) y comportamiento (métodos) en una sola unidad.
+**Reutilización de Código**: Las clases permiten definir plantillas reutilizables para crear múltiples objetos con el mismo comportamiento.
+**Modularidad**: Facilita la organización del código en partes más pequeñas y manejables.
+**Herencia y Polimorfismo**: Permite la creación de jerarquías de clases y la reutilización de comportamientos a través de la herencia, así como el polimorfismo que permite tratar objetos de diferentes clases de manera uniforme.
+
