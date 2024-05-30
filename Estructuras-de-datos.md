@@ -102,8 +102,12 @@ Las tuplas soportan algunas operaciones como acceso por índice ([index]), desem
 
 Las tuplas tienen diversas aplicaciones en Python, incluyendo:
 
-**Almacenamiento de datos estáticos: **Se utilizan para almacenar datos que no cambian con el tiempo, como constantes, configuraciones o información de contacto.
-**Claves de diccionarios:** Las tuplas son inmutables, lo que las hace ideales para usar como claves en diccionarios, asegurando que las claves no se modifiquen accidentalmente.
+**Almacenamiento de datos estáticos: ** Se utilizan para almacenar datos que no cambian con el tiempo, como constantes, configuraciones o información de contacto.
+
+**Claves de diccionarios:** Las tuplas son inmutables, lo que las hace ideales para usar como claves en diccionarios, asegurando que las claves 
+no se modifiquen accidentalmente.
+
 **Retorno de funciones:** Las tuplas son eficientes para devolver múltiples valores desde una función.
+
 **Empaquetado de datos:** Se pueden usar para empaquetar datos relacionados en una sola estructura.
 
