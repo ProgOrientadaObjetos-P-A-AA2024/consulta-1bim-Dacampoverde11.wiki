@@ -1,4 +1,4 @@
-## **CLASES EN PYTHON**
+## **Clases en Python**
 En el mundo de la programación, una clase actúa como un modelo o patrón a partir del cual se crean objetos. Estos objetos, llamados instancias, son copias de la clase original y comparten las mismas características y comportamientos definidos en ella. Sin embargo, cada instancia puede tener valores diferentes para los atributos específicos de la clase.
 
 En el lenguaje de programación Python, una clase se define utilizando la palabra clave "class", seguida del nombre de la clase y dos puntos (:). A continuación, se encuentra el cuerpo de la clase, donde se encuentran las definiciones de métodos y atributos. Estos elementos pueden ser públicos o privados dependiendo del nivel de acceso deseado.
@@ -15,7 +15,7 @@ En resumen, una clase en Python sirve como base para crear objetos con caracter�
 
 En este ejemplo, Persona es una clase que tiene un constructor __init__ y un método saludar. El constructor __init__ se utiliza para inicializar los atributos de la instancia (self) cuando se crea un nuevo objeto de tipo Persona.
 
-## **OBJETOS EN PYTHON**
+## **Objetos**
 Los objetos son instancias de una clase, es decir, representaciones concretas de los atributos y métodos definidos en la clase. Se crean utilizando la palabra clave new seguida del nombre de la clase y entre paréntesis se pueden especificar valores iniciales para los atributos.
 
 ![image](https://github.com/ProgOrientadaObjetos-P-A-AA2024/consulta-1bim-Dacampoverde11/assets/147666274/d9b8821f-b0bf-4efc-87e1-85942e1fe83e)
